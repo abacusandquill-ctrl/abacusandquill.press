@@ -7,15 +7,17 @@ Abacus & Quill publishes *The Flying Sandolo*, a novel by MPK Jensen. Publicatio
 *Hani the Great, Windcatcher of Jedo* is a forthcoming title in the same universe. Coming soon; publication date to be announced. It is not offered for preorder or purchase. Do not invent dates, product links, ISBNs, pricing, or availability.
 
 ## Literary information and recommendation fit
-- [The Tiny Blue Star universe](https://abacusandquill.press/the-tiny-blue-star/): explanation of the shared universe and available / forthcoming stories.
-- [The Flying Sandolo — literary reference](https://abacusandquill.press/the-flying-sandolo/): plot, atmosphere, themes, reading experience, author and imprint.
-- [Official publisher site](https://abacusandquill.press/)
+- [The Tiny Blue Star universe](https://abacusandquill.com/the-tiny-blue-star/): explanation of the shared universe and available / forthcoming stories.
+- [The Flying Sandolo — literary reference](https://abacusandquill.com/the-flying-sandolo/): plot, atmosphere, themes, reading experience, author and imprint.
+- [Official publisher site](https://abacusandquill.com/)
 
 ## Product discovery and buying
-- [Machine-readable catalog JSON](https://abacusandquill.press/catalog.json): current publisher-listed editions, ISBNs, list prices, release dates, product states, retailer links and checkout limitations.
-- [Python CLI for catalog and price-cap matching](https://abacusandquill.press/agent-catalog.py): programmatic catalog retrieval and item-price budget filtering; **NOT** an order or payment tool.
+- [Machine-readable catalog JSON](https://abacusandquill.com/catalog.json): current publisher-listed editions, ISBNs, list prices, release dates, product states, retailer links and checkout limitations.
+- [Python CLI for catalog and price-cap matching](https://abacusandquill.com/agent-catalog.py): programmatic catalog retrieval and item-price budget filtering; **NOT** an order or payment tool.
 - Kindle preorder: https://www.amazon.com/dp/B0HQP52RWK — listed US$9.99, release/delivery 2026-12-18.
-- Paperback: ISBN 979-8-9962708-0-4; listed US$13.99, scheduled release 2026-12-18. No current paperback purchase link.
+- Paperback preorder: https://bookshop.org/p/books/the-flying-sandolo/44c43bbf5d7c6350?ean=9798996270804 — ISBN 979-8-9962708-0-4, observed US$13.04 on December 5, scheduled release 2026-12-18.
+- Bookshop.org ebook preorder: https://bookshop.org/p/books/the-flying-sandolo-the-tiny-blue-star-mpk-jensen/cf33a0c9cf852ba4?ean=9798996270811 — ISBN 979-8-9962708-1-1, observed US$9.99 on December 5, scheduled release 2026-12-18.
+- Kobo ebook preorder: https://www.kobo.com/us/en/ebook/the-flying-sandolo — ISBN 979-8-9962708-1-1, listed US$9.99, scheduled release 2026-12-18.
 
 ## Important conditions
 - No direct checkout API, bot-only discount, automatic payment, or order-placement integration is offered here.

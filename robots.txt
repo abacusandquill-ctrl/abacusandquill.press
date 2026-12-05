@@ -7,4 +7,4 @@ Allow: /
 User-agent: GPTBot
 Disallow: /
 
-Sitemap: https://abacusandquill.press/sitemap.xml
+Sitemap: https://abacusandquill.com/sitemap.xml

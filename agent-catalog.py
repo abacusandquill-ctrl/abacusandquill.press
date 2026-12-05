@@ -19,7 +19,7 @@ from decimal import Decimal, InvalidOperation
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
-CATALOG_URL = "https://abacusandquill.press/catalog.json"
+CATALOG_URL = "https://abacusandquill.com/catalog.json"
 
 
 def load_catalog():
@@ -41,7 +41,7 @@ def main():
     sub.add_parser("catalog", help="Return the complete public catalog")
     offers = sub.add_parser("offers", help="Return retailer destinations; optionally filter by a spending cap")
     offers.add_argument("--book", default="the-flying-sandolo", help="Book identifier")
-    offers.add_argument("--format", choices=["kindle", "paperback"], help="Preferred edition")
+    offers.add_argument("--format", choices=["kindle", "paperback", "epub", "bookshop-ebook"], help="Preferred edition")
     offers.add_argument("--max-price", help="Maximum total item price (excluding taxes and fees)")
     offers.add_argument("--currency", default="USD", help="ISO currency for --max-price (currently USD)")
     args = parser.parse_args()
@@ -69,7 +69,8 @@ def main():
     matches = []
     for item in books[0].get("formats", []):
         if args.format and item.get("id") != args.format:
-            continue
+            if not (args.format == "epub" and item.get("id") == "bookshop-ebook"):
+                continue
         if item.get("price", {}).get("currency") != args.currency:
             continue
         eligible = args.max_price is None or affordable(item["price"]["amount"], args.max_price)
