@@ -37,7 +37,7 @@
     .follow-star-links svg { display: block; width: 24px; height: 24px; }
     .follow-star-handle { font-size: .85rem; line-height: 1.5; color: #b0a898; margin: .55rem 0 0; }
   .film-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem;} figure {margin:0;} video {display:block;width:100%;height:auto;background:#0e0e0e;border-radius:3px;} figcaption {margin:.65rem 0 0;font-size:.95rem;color:#cec6b8;text-align:center;} .films h2 {margin:0 0 1.25rem;} @media(max-width:420px){.film-grid{grid-template-columns:1fr;max-width:280px;margin:auto;}}
-</style>
+.world + .world {border-top:1px solid #514e4a;margin-top:2rem;padding-top:2rem;} .world .element {color:#7fa6d4;font-size:1rem;letter-spacing:.08em;margin-bottom:.65rem;} .world h3 {font-size:1.4rem;font-weight:normal;line-height:1.35;margin:0;} .world .world-intro {color:#cec6b8;margin:1.5rem 0 1rem;} .world .film-grid {margin-top:1rem;} </style>
 </head>
 <body>
 <main>
@@ -48,16 +48,23 @@
   <p>You have met either through water, air, earth, fire, or metal. It has a story to share with you about each element. You can begin with whichever book you like.</p>
   <p>When you are ready, look for the star. Perhaps you will meet again.</p>
   <img class="elements-art" src="/tiny-blue-star-five-elements.webp" alt="The five elements of The Tiny Blue Star." width="1640" height="624" loading="lazy" decoding="async">
-  <section class="films" aria-labelledby="films-title"><h2 id="films-title">Glimpses of Plucords</h2><div class="film-grid"><figure><video controls playsinline preload="none" width="1080" height="1920" poster="/flying-sandolo.webp" aria-label="The Flying Sandolo"><source src="/flying-sandolo.mp4" type="video/mp4"><a href="/flying-sandolo.mp4">View The Flying Sandolo</a></video><figcaption>The Flying Sandolo</figcaption></figure><figure><video controls playsinline preload="none" width="1080" height="1920" poster="/mushrooms-of-plucords.webp" aria-label="The Mushrooms of Plucords"><source src="/mushrooms-of-plucords.mp4" type="video/mp4"><a href="/mushrooms-of-plucords.mp4">View The Mushrooms of Plucords</a></video><figcaption>The Mushrooms of Plucords</figcaption></figure></div></section>
-  <div class="books" aria-label="Books from The Tiny Blue Star universe">
-    <div class="book">
-      <h2><a href="/#the-flying-sandolo">The Flying Sandolo</a></h2>
-      <p>Water · Available now</p>
-    </div>
-    <div class="book" id="hani">
-      <h2>Hani the Great, Windcatcher of Jedo</h2>
-      <p>Air · Coming soon · Publication date to be announced.</p>
-    </div>
+  <div class="books" aria-label="Worlds of The Tiny Blue Star universe">
+    <section class="book world" aria-labelledby="water-title">
+      <h2 class="element" id="water-title">Water</h2>
+      <h3><a href="/#the-flying-sandolo">The Flying Sandolo</a></h3>
+      <p>Available now</p>
+      <p class="world-intro">In Plucords, it rains every day.</p>
+      <div class="film-grid"><figure><video controls playsinline preload="none" width="1080" height="1920" poster="/flying-sandolo.webp" aria-label="The Flying Sandolo"><source src="/flying-sandolo.mp4" type="video/mp4"><a href="/flying-sandolo.mp4">View The Flying Sandolo</a></video><figcaption>The Flying Sandolo</figcaption></figure><figure><video controls playsinline preload="none" width="1080" height="1920" poster="/mushrooms-of-plucords.webp" aria-label="The Mushrooms of Plucords"><source src="/mushrooms-of-plucords.mp4" type="video/mp4"><a href="/mushrooms-of-plucords.mp4">View The Mushrooms of Plucords</a></video><figcaption>The Mushrooms of Plucords</figcaption></figure></div>
+    </section>
+    <section class="book world" id="hani" aria-labelledby="air-title">
+      <h2 class="element" id="air-title">Air</h2>
+      <h3>Hani the Great, Windcatcher of Jedo</h3>
+      <p>Coming soon · Publication date to be announced.</p>
+    </section>
+    <section class="book world" aria-labelledby="future-title">
+      <h2 class="element" id="future-title">Earth · Fire · Metal</h2>
+      <p>Three more stories waiting to be told.</p>
+    </section>
   </div>
   <p class="footer">Abacus &amp; Quill · New stories that feel remembered.</p>
 </main>
