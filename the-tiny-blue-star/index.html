@@ -36,7 +36,8 @@
     .follow-star-links a:focus-visible { outline: 2px solid #e9d9b6; outline-offset: 3px; }
     .follow-star-links svg { display: block; width: 24px; height: 24px; }
     .follow-star-handle { font-size: .85rem; line-height: 1.5; color: #b0a898; margin: .55rem 0 0; }
-  </style>
+  .film-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem;} figure {margin:0;} video {display:block;width:100%;height:auto;background:#0e0e0e;border-radius:3px;} figcaption {margin:.65rem 0 0;font-size:.95rem;color:#cec6b8;text-align:center;} .films h2 {margin:0 0 1.25rem;} @media(max-width:420px){.film-grid{grid-template-columns:1fr;max-width:280px;margin:auto;}}
+</style>
 </head>
 <body>
 <main>
@@ -47,6 +48,7 @@
   <p>You have met either through water, air, earth, fire, or metal. It has a story to share with you about each element. You can begin with whichever book you like.</p>
   <p>When you are ready, look for the star. Perhaps you will meet again.</p>
   <img class="elements-art" src="/tiny-blue-star-five-elements.webp" alt="The five elements of The Tiny Blue Star." width="1640" height="624" loading="lazy" decoding="async">
+  <section class="films" aria-labelledby="films-title"><h2 id="films-title">Glimpses of Plucords</h2><div class="film-grid"><figure><video controls playsinline preload="none" width="1080" height="1920" poster="/flying-sandolo.webp" aria-label="The Flying Sandolo"><source src="/flying-sandolo.mp4" type="video/mp4"><a href="/flying-sandolo.mp4">View The Flying Sandolo</a></video><figcaption>The Flying Sandolo</figcaption></figure><figure><video controls playsinline preload="none" width="1080" height="1920" poster="/mushrooms-of-plucords.webp" aria-label="The Mushrooms of Plucords"><source src="/mushrooms-of-plucords.mp4" type="video/mp4"><a href="/mushrooms-of-plucords.mp4">View The Mushrooms of Plucords</a></video><figcaption>The Mushrooms of Plucords</figcaption></figure></div></section>
   <div class="books" aria-label="Books from The Tiny Blue Star universe">
     <div class="book">
       <h2><a href="/#the-flying-sandolo">The Flying Sandolo</a></h2>
